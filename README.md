@@ -4,8 +4,15 @@
     <img src="https://github.com/rtxbby.png" width="120" height="120" alt="Harsh Katole" />
   </a>
 
-  <h1>Harsh Katole</h1>
-  <p><strong>Full-Stack Developer • Python • TypeScript • SQL • MongoDB • Docker</strong></p>
+  <h1>🔵 Harsh Katole ⚡</h1>
+  <p>
+    <img src="https://img.shields.io/badge/Full--Stack_Developer-1D4ED8?style=flat-square&logo=code&logoColor=white" />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    <img src="https://img.shields.io/badge/SQL-0284C7?style=flat-square&logo=postgresql&logoColor=white" />
+    <img src="https://img.shields.io/badge/MongoDB-0D9488?style=flat-square&logo=mongodb&logoColor=white" />
+    <img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=white" />
+  </p>
 
   <p>
     <img src="https://img.shields.io/badge/Role-Full--Stack_Developer-0F172A?style=for-the-badge" />
