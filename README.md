@@ -4,11 +4,8 @@
     <img src="https://github.com/rtxbby.png" width="120" height="120" alt="Harsh Katole" />
   </a>
 
-  <h1>
-    <a href="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=34&duration=1500&pause=400&color=1D4ED8¢er=true&vCenter=true&repeat=true&width=550&lines=HARSH+KATOLE;FULL-STACK+DEVELOPER;PYTHON+%26+TYPESCRIPT+ENGINEER;SCALABLE+SYSTEMS+BUILDER">
-      <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=34&duration=1500&pause=400&color=1D4ED8¢er=true&vCenter=true&repeat=true&width=550&lines=HARSH+KATOLE;FULL-STACK+DEVELOPER;PYTHON+%26+TYPESCRIPT+ENGINEER;SCALABLE+SYSTEMS+BUILDER" alt="Harsh Katole" />
-    </a>
-  </h1>
+  <h1>Harsh Katole</h1>
+  <p><strong>Full-Stack Developer • Python • TypeScript • SQL • MongoDB • Docker</strong></p>
 
   <p>
     <img src="https://img.shields.io/badge/Role-Full--Stack_Developer-0F172A?style=for-the-badge" />
@@ -34,18 +31,11 @@
 
 ### ⚡ Core Highlights
 
-<table>
-  <tr>
-    <td bgcolor="#0F172A">
-      <font color="#38BDF8"><b>💻 Full-Stack Engineering</b></font><br/>
-      <font color="#F8FAFC">Designing responsive frontends and high-speed backend APIs from scratch.</font>
-    </td>
-    <td bgcolor="#1E3A8A">
-      <font color="#FACC15"><b>🗄️ Database & Cloud</b></font><br/>
-      <font color="#F8FAFC">Structuring relational SQL & NoSQL MongoDB architectures containerized with Docker.</font>
-    </td>
-  </tr>
-</table>
+| Focus Area | What I Build |
+| :--- | :--- |
+| **💻 Full-Stack Engineering** | Responsive frontends and reliable backend APIs built end-to-end |
+| **🗄️ Databases & Cloud** | Structured relational **SQL** and **MongoDB** schemas containerized with **Docker** |
+| **🚀 Product Execution** | Turning ideas into clean, scalable, production-ready applications |
 
 ---
 
