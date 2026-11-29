@@ -1,33 +1,31 @@
-<h1 align="center">Hi 👋, I'm Harsh Katole</h1>
-<h3 align="center">Founder @Reincrew.in | Full-Stack Developer & AI Product Builder</h3>
+<div align="center">
+  <h1>Harsh Katole</h1>
+  <p><strong>Full-Stack Developer | Building Scalable Web Apps, APIs & Cloud Systems</strong></p>
 
-<p align="center">
-  <a href="https://reincrew.in" target="_blank">
-    <img src="https://img.shields.io/badge/Website-Reincrew.in-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/harsh-katole-032961329/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:harshkatole33@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-### 🚀 About Me
-- 🔭 Founder at **[Reincrew.in](https://reincrew.in)** — building AI-automated interviews & technical assessment infrastructure
-- 💻 Full-Stack Developer working across **Python, JavaScript/TypeScript, React, and Cloud APIs**
-- 📍 Based in **Nagpur, India**
+  <p>
+    <a href="https://www.linkedin.com/in/harsh-katole-032961329/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+    </a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=harshkatole33@gmail.com" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/Email-Send_Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send Email via Gmail" />
+    </a>
+    <a href="https://github.com/rtxbby?tab=repositories" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
+    </a>
+  </p>
+</div>
 
 ---
 
-### 📊 GitHub Stats
+### About Me
+- Full-Stack Developer focused on clean frontend interfaces, reliable backend APIs, and structured databases
+- Experienced with **Python**, **SQL**, **MongoDB**, **Docker**, and modern web technologies (**HTML, CSS, JavaScript, TypeScript, Tailwind CSS**)
+- Based in **Nagpur, India** — open to full-stack engineering roles, product builds, and technical collaborations
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rtxbby&show_icons=true&theme=tokyonight&hide_border=true" alt="Harsh's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rtxbby&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=rtxbby&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+---
+
+### Tech Stack & Tools
+Click any badge below to view official documentation and resources:
+
+<p align="left">
+  <a href="https://docs.python.org/3/" target="_blank" rel
